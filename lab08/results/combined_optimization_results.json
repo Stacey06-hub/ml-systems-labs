@@ -1,0 +1,51 @@
+[
+    {
+        "name": "baseline",
+        "accuracy_percent": 92.44,
+        "latency_ms": 2.008050000295043,
+        "size_mb": 3.7403011322021484,
+        "measurement_source": "Task 5"
+    },
+    {
+        "name": "pruned",
+        "accuracy_percent": 91.85,
+        "latency_ms": 1.3644939998630434,
+        "size_mb": 2.754983901977539,
+        "measurement_source": "Task 5"
+    },
+    {
+        "name": "distilled",
+        "accuracy_percent": 89.44,
+        "latency_ms": 0.397904000710696,
+        "size_mb": 0.31075286865234375,
+        "measurement_source": "Task 5"
+    },
+    {
+        "name": "dynamic_quant",
+        "accuracy_percent": 92.47,
+        "latency_ms": 2.6279119995888323,
+        "size_mb": 1.1522445678710938,
+        "measurement_source": "Task 5"
+    },
+    {
+        "name": "static_quant",
+        "accuracy_percent": 92.46,
+        "latency_ms": 0.9768659994006156,
+        "size_mb": 0.9512271881103516,
+        "measurement_source": "Task 3"
+    },
+    {
+        "name": "pruned_dynamic_quant",
+        "accuracy_percent": 91.87,
+        "latency_ms": 1.6628429992124438,
+        "size_mb": 0.8134365081787109,
+        "measurement_source": "Task 5"
+    },
+    {
+        "name": "distilled_dynamic_quant",
+        "accuracy_percent": 89.46,
+        "latency_ms": 0.7054694998078048,
+        "size_mb": 0.09562873840332031,
+        "measurement_source": "Task 5"
+    }
+]

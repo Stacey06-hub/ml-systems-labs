@@ -1,0 +1,14 @@
+{
+    "backend": "fbgemm",
+    "calibration_images": 500,
+    "baseline": {
+        "accuracy_percent": 92.44,
+        "latency_ms": 1.9206760008819401,
+        "size_mb": 3.7404613494873047
+    },
+    "static_quantized": {
+        "accuracy_percent": 92.46,
+        "latency_ms": 0.9768659994006156,
+        "size_mb": 0.9512271881103516
+    }
+}

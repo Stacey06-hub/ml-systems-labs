@@ -1,0 +1,24 @@
+
+{
+    "project": "Adult Census Income Classification",
+    "dataset": "Adult Census Income",
+    "dataset_rows": 48842,
+    "dataset_columns": 15,
+    "model": "Logistic Regression",
+    "feature_engineering": [
+        "capital_net",
+        "hours_per_age"
+    ],
+    "split": {
+        "train_test_ratio": "70/30",
+        "random_state": 42,
+        "training_rows_before_duplicate_removal": 34189,
+        "training_rows_after_duplicate_removal": 34165,
+        "test_rows": 14653
+    },
+    "metrics": {
+        "accuracy": 0.8578,
+        "f1_score_positive_class": 0.6696,
+        "positive_class": ">50K"
+    }
+}

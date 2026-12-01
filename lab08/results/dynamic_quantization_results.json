@@ -1,0 +1,14 @@
+{
+    "backend": "fbgemm",
+    "quantized_layers": "nn.Linear only",
+    "baseline": {
+        "accuracy_percent": 92.44,
+        "latency_ms": 1.6880240000318736,
+        "size_mb": 3.740367889404297
+    },
+    "dynamic_quantized": {
+        "accuracy_percent": 92.47,
+        "latency_ms": 2.250062999082729,
+        "size_mb": 1.152313232421875
+    }
+}

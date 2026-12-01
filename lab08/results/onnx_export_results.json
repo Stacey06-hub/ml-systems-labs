@@ -1,0 +1,13 @@
+{
+    "onnx_version": "1.16.1",
+    "onnx_runtime_version": "1.18.0",
+    "execution_provider": "CPUExecutionProvider",
+    "opset_version": 17,
+    "max_absolute_difference": 1.430511474609375e-06,
+    "mean_absolute_difference": 5.155801545697614e-07,
+    "tolerance": 0.0001,
+    "outputs_match": true,
+    "pytorch_latency_ms": 2.182427499210462,
+    "onnx_runtime_latency_ms": 1.0139035002794117,
+    "onnx_model_size_mb": 3.7388954162597656
+}

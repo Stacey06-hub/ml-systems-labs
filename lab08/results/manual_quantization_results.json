@@ -1,0 +1,38 @@
+[
+    {
+        "method": "per_tensor",
+        "bits": 8,
+        "scale": 0.004100941766904095,
+        "mse": 1.4055366364118527e-06
+    },
+    {
+        "method": "per_tensor",
+        "bits": 4,
+        "scale": 0.07440280062811715,
+        "mse": 0.00045997288543730974
+    },
+    {
+        "method": "per_tensor",
+        "bits": 2,
+        "scale": 0.5208196043968201,
+        "mse": 0.00436685374006629
+    },
+    {
+        "method": "per_channel",
+        "bits": 8,
+        "scale": "individual scale per output channel",
+        "mse": 3.0314791388263984e-07
+    },
+    {
+        "method": "per_channel",
+        "bits": 4,
+        "scale": "individual scale per output channel",
+        "mse": 9.991266415454447e-05
+    },
+    {
+        "method": "per_channel",
+        "bits": 2,
+        "scale": "individual scale per output channel",
+        "mse": 0.0031469250097870827
+    }
+]
