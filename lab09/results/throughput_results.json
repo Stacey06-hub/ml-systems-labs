@@ -1,0 +1,50 @@
+[
+    {
+        "batch_size": 1,
+        "average_batch_latency_ms": 5.1131989993155,
+        "latency_per_sample_ms": 5.1131989993155,
+        "throughput_samples_per_second": 195.57228266176793
+    },
+    {
+        "batch_size": 2,
+        "average_batch_latency_ms": 10.227037000004202,
+        "latency_per_sample_ms": 5.113518500002101,
+        "throughput_samples_per_second": 195.56006299763834
+    },
+    {
+        "batch_size": 4,
+        "average_batch_latency_ms": 16.66460599983111,
+        "latency_per_sample_ms": 4.166151499957778,
+        "throughput_samples_per_second": 240.0296772717302
+    },
+    {
+        "batch_size": 8,
+        "average_batch_latency_ms": 31.138192999642342,
+        "latency_per_sample_ms": 3.892274124955293,
+        "throughput_samples_per_second": 256.9192117247102
+    },
+    {
+        "batch_size": 16,
+        "average_batch_latency_ms": 69.24122900003567,
+        "latency_per_sample_ms": 4.32757681250223,
+        "throughput_samples_per_second": 231.0761988351154
+    },
+    {
+        "batch_size": 32,
+        "average_batch_latency_ms": 90.52412699908018,
+        "latency_per_sample_ms": 2.8288789687212557,
+        "throughput_samples_per_second": 353.4969191177635
+    },
+    {
+        "batch_size": 64,
+        "average_batch_latency_ms": 172.50972700072452,
+        "latency_per_sample_ms": 2.6954644843863207,
+        "throughput_samples_per_second": 370.9935730159216
+    },
+    {
+        "batch_size": 128,
+        "average_batch_latency_ms": 387.0969430007972,
+        "latency_per_sample_ms": 3.024194867193728,
+        "throughput_samples_per_second": 330.6665224678264
+    }
+]

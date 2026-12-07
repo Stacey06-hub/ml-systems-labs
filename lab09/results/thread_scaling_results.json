@@ -1,0 +1,32 @@
+[
+    {
+        "threads": 1,
+        "average_batch_latency_ms": 54.600575999356806,
+        "throughput_samples_per_second": 586.0744033245539,
+        "speedup": 1.0
+    },
+    {
+        "threads": 2,
+        "average_batch_latency_ms": 32.438435999210924,
+        "throughput_samples_per_second": 986.4840586265753,
+        "speedup": 1.6832061817248212
+    },
+    {
+        "threads": 4,
+        "average_batch_latency_ms": 30.13828300172463,
+        "throughput_samples_per_second": 1061.772497065239,
+        "speedup": 1.8116684350011694
+    },
+    {
+        "threads": 8,
+        "average_batch_latency_ms": 20.52950100041926,
+        "throughput_samples_per_second": 1558.7324796324317,
+        "speedup": 2.6596153505261397
+    },
+    {
+        "threads": 10,
+        "average_batch_latency_ms": 20.72541299974546,
+        "throughput_samples_per_second": 1543.9981823471026,
+        "speedup": 2.634474690565992
+    }
+]

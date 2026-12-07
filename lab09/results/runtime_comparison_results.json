@@ -1,0 +1,17 @@
+{
+    "warmup_iterations": 10,
+    "timed_repetitions": 100,
+    "cpu_threads": 1,
+    "pytorch": {
+        "mean_latency_ms": 2.536622993648052,
+        "p50_latency_ms": 2.4247000692412257,
+        "throughput_samples_per_second": 394.2249212847538
+    },
+    "onnx_runtime": {
+        "mean_latency_ms": 0.8936999994330108,
+        "p50_latency_ms": 0.854550045914948,
+        "throughput_samples_per_second": 1118.9437178409187
+    },
+    "onnx_speedup": 2.8383383632733126,
+    "max_output_difference": 1.430511474609375e-06
+}

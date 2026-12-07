@@ -1,0 +1,12 @@
+{
+    "warmup_iterations": 10,
+    "repetitions": 100,
+    "seed": 42,
+    "device": "CPU",
+    "cpu_threads": 1,
+    "p50_ms": 2.29199999012053,
+    "p95_ms": 4.0336149744689465,
+    "p99_ms": 4.930915823206306,
+    "mean_latency_ms": 2.476448998786509,
+    "throughput_samples_per_second": 403.8039953538363
+}

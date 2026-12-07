@@ -1,0 +1,20 @@
+{
+    "training": {
+        "epochs": 1,
+        "training_samples": 256,
+        "estimated_emissions_kg_co2": 4.629555800682056e-06
+    },
+    "inference": {
+        "inference_runs": 100,
+        "estimated_emissions_kg_co2": 9.107532059892135e-07
+    },
+    "device": "CPU",
+    "cpu_threads": 1,
+    "seed": 42,
+    "limitations": [
+        "Energy and carbon values are estimates.",
+        "Short workloads may be affected by measurement resolution.",
+        "Synthetic training data was used for this controlled experiment.",
+        "Results depend on hardware, electricity carbon intensity and system conditions."
+    ]
+}

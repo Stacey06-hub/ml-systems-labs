@@ -1,0 +1,41 @@
+{
+    "cpu": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "thread_count": 1,
+    "matrix_multiplication": [
+        {
+            "matrix_size": 128,
+            "average_time_seconds": 8.626999333500862e-05,
+            "achieved_gflops": 48.61834153287153
+        },
+        {
+            "matrix_size": 256,
+            "average_time_seconds": 0.0005266799824312329,
+            "achieved_gflops": 63.709336066101784
+        },
+        {
+            "matrix_size": 512,
+            "average_time_seconds": 0.005312549998052418,
+            "achieved_gflops": 50.528551467451315
+        },
+        {
+            "matrix_size": 1024,
+            "average_time_seconds": 0.034971590037457645,
+            "achieved_gflops": 61.40652014105897
+        },
+        {
+            "matrix_size": 2048,
+            "average_time_seconds": 0.26925600001898903,
+            "achieved_gflops": 63.80496324237308
+        }
+    ],
+    "elementwise_addition": {
+        "elements": 10000000,
+        "average_time_seconds": 0.010861989995464682,
+        "estimated_bandwidth_gbs": 11.04769936725267
+    },
+    "method_notes": {
+        "matmul_flops": "2*n^3",
+        "addition_bytes": "3*4*N",
+        "timing": "CPU wall-clock time using time.perf_counter"
+    }
+}
