@@ -1,53 +1,75 @@
-Individual Project Proposal: Systems-Optimized Handwritten Digit Recognition and Model Compression
+Individual Machine Learning Systems Project Proposal
 
-Student Name: Stacey Mufaro Nyirenda  
+Project Title: Forex Time-Series Anomaly Detection Using Deep Learning
+
+Student Name: Stacey Mufaro Nyirenda
+
 Student ID: 73505
 
 1. Problem Statement
 
-Handwritten digit recognition is a computer vision task used in applications such as postal code reading and automated form processing. This project aims to develop a Convolutional Neural Network (CNN) using PyTorch to recognise handwritten digits from 0–9. The main focus is to build an efficient and reproducible machine learning pipeline and investigate model compression techniques to reduce storage and inference costs while maintaining high accuracy.
+The Forex market is always changing. Currency prices can sometimes show unusual movements, such as sudden increases, sharp drops or periods of high price changes. These movements can be difficult to identify because normal market behaviour also changes over time.
 
-2. Dataset
+This project aims to build a deep learning system that learns normal currency price movements and detects unusual changes. The system will use a Temporal Convolutional Autoencoder to study past price patterns and identify movements that are different from normal behaviour.
 
-Dataset: MNIST (60,000 training images and 10,000 testing images).
-Split: 55,000 training, 5,000 validation and 10,000 testing images, using a fixed random seed.
-Preprocessing: Image normalisation, tensor conversion and configurable PyTorch DataLoaders.
-Experiments: Compare `num_workers` [0, 1, 2, 4, 8], batch sizes [32, 64, 128, 256, 512] and gradient accumulation.
+2. Dataset and ML Pipeline
 
-3. Success Metrics
+Historical Forex data will be collected from Dukascopy. The project will focus on three currency pairs: EUR/USD, GBP/USD and USD/JPY.
 
-Primary Metric: Test classification accuracy ≥ 97%.
-Secondary Metrics: Training throughput (samples/s), peak memory, parameter count, model size and inference latency.
-Profiling: Use `torch.profiler` to measure data loading, forward pass, backward pass and optimizer step time.
+The data will include timestamps, opening prices, highest prices, lowest prices, closing prices and tick volume.
+
+The data will first be cleaned and prepared for training. New features, such as percentage price changes and rolling volatility, will be created to help the model understand how prices change over time.
+
+The data will then be scaled and divided into small time-series windows. It will be split into training, validation and testing sets in time order to avoid using future data when training the model.
+
+Artificial unusual price movements will also be added to some data so that the system can be tested on examples of both normal and unusual behaviour.
+
+3. Model Development and Evaluation
+
+A Temporal Convolutional Autoencoder will be built using PyTorch. The model will learn normal Forex price patterns and try to recreate the data it receives.
+
+When the model finds a pattern that is very different from what it has learned, its reconstruction error will be higher. This error will be used to help identify possible unusual market movements.
+
+A detection threshold will be selected using the validation data.
+
+The model will be evaluated using precision, recall, F1-score, false positive rate and reconstruction error. The target is to achieve an F1-score of at least 0.80 on the test data containing controlled artificial anomalies.
 
 4. Deployment Constraints
 
-The final model should support efficient local CPU inference without specialised hardware.
+The system should be able to run on a normal computer without expensive hardware.
 
-Latency: ≤ 50 ms per image prediction (batch size 1).
-Model Size: ≤ 5 MB for the final serialized model.
-Accuracy: Aim to maintain ≥ 97% classification accuracy after optimisation.
+Data processing time will measure how long it takes to collect and prepare the Forex data. Inference time will measure how long the trained model takes to check one input window for unusual patterns.
 
-5. Planned Training and Optimization
+The initial target is for the model to make a prediction within approximately 50 milliseconds per input window on the selected CPU. The model size target is approximately 5 MB or less, where possible.
 
-The pipeline will use a single YAML configuration, fixed random seeds, checkpoint saving and recovery, and MLflow tracking of parameters, metrics and artifacts.
+Memory usage and processing time will also be monitored.
 
-Training experiments will compare:
+5. Planned Optimisation
 
-Optimizers and Schedulers: Adam vs. SGD with momentum, using StepLR, CosineAnnealingLR and ReduceLROnPlateau.
-Data Loading: Worker and batch-size configurations to identify performance bottlenecks.
-Gradient Accumulation: Compare batch size 256 against batch size 64 with accumulation steps of 4.
-Checkpoint Recovery: Interrupt training after epoch 3 and resume from the saved checkpoint.
+Different methods will be tested to make the model faster and smaller while keeping its performance as good as possible.
 
-Model compression will investigate:
+Hyperparameter tuning will involve testing different learning rates, batch sizes and model settings to find a good configuration.
 
-Unstructured Pruning: Global magnitude-based pruning at sparsity levels [25%, 50%, 75%, 90%].
-Structured Pruning: Remove less important CNN filters using L2-norm-based pruning and fine-tuning.
-Knowledge Distillation: Transfer knowledge from a larger teacher CNN to a smaller student CNN using temperature-scaled KL divergence (T = 4, α = 0.5), comparing the student against one trained from scratch.
-INT8 Quantization: Apply quantization to reduce model size and evaluate CPU inference performance.
+Pruning will be used to remove less important parts of the model. The model will then be trained again briefly to help maintain its performance.
 
-The baseline, pruned, distilled and quantized models will be compared based on accuracy, model size and inference latency.
+Quantisation will be tested to reduce the size of the model and make it use fewer computer resources.
+
+Knowledge distillation will also be explored. This involves training a smaller model to learn from a larger model so that it can give similar results while using fewer resources.
+
+MLflow will be used to record experiments and save model checkpoints. The original model and improved versions will be compared using F1-score, prediction time, memory usage and model size.
 
 6. Expected Outcome
 
-A reproducible PyTorch training pipeline and a compact handwritten digit recognition model that maintains high accuracy while meeting the specified deployment constraints.
+The expected outcome is a working machine learning system that can process Forex data, learn normal price patterns and identify possible unusual movements.
+
+The project will demonstrate important Machine Learning Systems skills, including data preparation, feature creation, model training, testing, prediction, experiment tracking and model optimisation.
+
+References
+
+1. Dukascopy Historical Data: https://www.dukascopy.com/swiss/english/marketwatch/historical/
+
+2. Dukascopy-node Documentation: https://github.com/Leo4815162342/dukascopy-node
+
+3. PyTorch Documentation: https://pytorch.org/docs/stable/index.html
+
+4. MLflow Documentation: https://mlflow.org/docs/latest/index.html
