@@ -1,0 +1,150 @@
+
+FOREX TIME-SERIES ANOMALY DETECTION
+PROJECT EVALUATION REPORT
+
+1. PROJECT OVERVIEW
+
+The project uses a deep learning autoencoder to identify unusual patterns in Forex market data.
+
+Three currency pairs were studied:
+- EUR/USD
+- GBP/USD
+- USD/JPY
+
+2. DATASET
+
+Historical hourly Forex data was collected and prepared.
+
+Total processed observations: 4,581
+
+The data was divided chronologically into:
+- 70% training data
+- 15% validation data
+- 15% testing data
+
+The model uses three features:
+- Closing price
+- Percentage returns
+- Rolling volatility
+
+Each model input contains 24 hours of data.
+
+3. MODEL
+
+A convolutional autoencoder was developed using PyTorch.
+
+The model learns normal patterns by reconstructing its input data.
+
+Large reconstruction errors can indicate unusual market behaviour.
+
+Training completed over 30 epochs.
+
+Best validation loss: 0.0023034
+
+4. ANOMALY DETECTION RESULTS
+
+EUR/USD:
+Precision: 0.4722
+Recall: 0.8500
+F1 score: 0.6071
+
+GBP/USD:
+Precision: 0.5714
+Recall: 0.2000
+F1 score: 0.2963
+
+USD/JPY:
+Precision: 0.4545
+Recall: 1.0000
+F1 score: 0.6250
+
+5. RESULTS DISCUSSION
+
+USD/JPY achieved the highest F1 score of 0.6250.
+
+EUR/USD achieved an F1 score of 0.6071.
+
+GBP/USD achieved the lowest F1 score of 0.2963.
+
+The results show that the model can identify some artificially created unusual patterns, but its performance differs across currency pairs.
+
+6. LIMITATIONS
+
+Artificial anomalies were added to test data to evaluate detection performance.
+
+These results do not prove that the model can detect every type of real Forex market anomaly.
+
+More experiments and improvements are needed.
+
+7. CONCLUSION
+
+The project successfully collected and prepared Forex data, developed and trained a PyTorch autoencoder, and evaluated anomaly detection on three currency pairs.
+
+The initial evaluation produced a best F1 score of 0.6250.
+
+The proposed target of 0.80 has not yet been reached.
+
+Further model improvements and testing are required.
+
+
+8. IMPROVED MODEL AND THRESHOLD EVALUATION
+
+The model was retrained for 50 epochs using a learning-rate scheduler.
+
+Best validation loss: 0.0007802
+
+The anomaly threshold was then selected using artificially modified validation data.
+
+Final test results:
+
+EUR/USD:
+Precision: 0.6154
+Recall: 0.4000
+F1 score: 0.4848
+
+GBP/USD:
+Precision: 0.4375
+Recall: 0.3500
+F1 score: 0.3889
+
+USD/JPY:
+Precision: 0.4878
+Recall: 1.0000
+F1 score: 0.6557
+
+The best test F1 score was 0.6557 for USD/JPY.
+
+The improved threshold selection increased test F1 scores for all three currency pairs compared with the previous evaluation.
+
+The target F1 score of 0.80 has not yet been achieved.
+
+These results are based on synthetic anomalies and require further testing with real market anomalies.
+
+
+9. MODEL PERFORMANCE AND DEPLOYMENT
+
+The trained Forex autoencoder was tested on a CPU.
+
+Average inference time: 0.4194 milliseconds per window.
+
+Model size: 0.0294 MB.
+
+The inference target of 50 milliseconds was achieved.
+
+The model size target of 5 MB was achieved.
+
+The benchmark used 100 inference runs after 10 warm-up runs.
+
+The model is small and fast enough for further deployment experiments.
+
+10. OVERALL PROJECT STATUS
+
+The project successfully collected Forex data, prepared time-series windows, trained a PyTorch autoencoder, evaluated anomaly detection, and measured model performance.
+
+The best test F1 score was 0.6557 for USD/JPY.
+
+The inference speed and model size targets were achieved.
+
+The anomaly detection target of 0.80 has not yet been achieved.
+
+

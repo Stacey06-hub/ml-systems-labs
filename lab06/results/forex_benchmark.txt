@@ -1,0 +1,5 @@
+FOREX MODEL PERFORMANCE BENCHMARK
+----------------------------------
+Average inference time: 0.4194 ms
+Model size: 0.0294 MB
+Number of benchmark runs: 100
